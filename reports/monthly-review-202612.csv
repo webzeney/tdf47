@@ -61,3 +61,143 @@ checked_at,entity_code,entity_name,kind,prev_status,new_status,link_id,url,http_
 2026-12-01T17:40:26,014389,沼田町,sns_youtube,dead,dead,4771,https://www.youtube.com/@user-cy2lg2up5z,404,https://www.youtube.com/@user-cy2lg2up5z,,HTTPError 404,0
 2026-12-01T17:40:26,014524,鷹栖町,kouhou,dead,dead,4780,https://www.town.takasu.hokkaido.jp/gyosei/administration/category/?category=188,404,https://www.town.takasu.hokkaido.jp/gyosei/administration/category/?category=188,,HTTPError 404,0
 2026-12-01T17:40:26,014575,上川町,kouhou,dead,dead,4814,https://www.town.hokkaido-kamikawa.lg.jp/section/chiikimiryoku/public/,404,https://www.town.hokkaido-kamikawa.lg.jp/section/chiikimiryoku/public/,,HTTPError 404,0
+2026-12-03T00:15:37,422126,西海市,saiyo,dead,ok,18000,https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/3/2136.html,200,https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/3/2136.html,令和8年度 第3回 西海市職員採用試験の実施について／西海市,,1
+2026-12-03T00:15:37,432067,玉名市,saiyo,ok,ok,18039,https://www.city.tamana.lg.jp/q/aview/1/1798.html,200,https://www.city.tamana.lg.jp/q/aview/1/1798.html,�������Ѿ���(�ɲû��»ܤ��ޤ�)�ö�̾��,,1
+2026-12-03T00:15:37,465275,龍郷町,saiyo,dead,dead,18246,https://www.town.tatsugo.lg.jp/somu/2jibosyu.html,404,https://www.town.tatsugo.lg.jp/somu/2jibosyu.html,,HTTPError 404,0
+2026-12-03T00:15:37,011088,札幌市厚別区,kouhou,dead,dead,18390,https://www.city.sapporo.jp/atsubetsu/joho/koho/index.html,404,https://www.city.sapporo.jp/atsubetsu/joho/koho/index.html,,HTTPError 404,0
+2026-12-03T00:15:37,011096,札幌市手稲区,kouhou,dead,dead,18555,https://www.city.sapporo.jp/teine/kurashi/kouhou/menu.html,404,https://www.city.sapporo.jp/teine/kurashi/kouhou/menu.html,,HTTPError 404,0
+2026-12-03T00:15:37,022071,三沢市,toukei,ok,ok,18691,"https://www.city.misawa.lg.jp/index.cfm/10,12951,40,204,html",200,"https://www.city.misawa.lg.jp/index.cfm/10,12951,40,204,html",水産統計 - 三沢市ウェブサイト -Misawa City-,,1
+2026-12-03T00:15:37,015431,美幌町,kouhou,dead,dead,4966,http://www.town.bihoro.hokkaido.jp/docs/2012040300017/,404,http://www.town.bihoro.hokkaido.jp/docs/2012040300017/,,HTTPError 404,0
+2026-12-03T00:15:37,015440,津別町,sns_youtube,dead,dead,4969,https://www.youtube.com/@user-np2ov3qu8u,404,https://www.youtube.com/@user-np2ov3qu8u,,HTTPError 404,0
+2026-12-03T00:15:37,015784,白老町,sns_line,dead,dead,5047,https://page.line.me/747lujzn,404,https://page.line.me/747lujzn,,HTTPError 404,0
+2026-12-03T00:15:37,015814,厚真町,kouhou,dead,dead,5053,https://www.town.atsuma.lg.jp/office/politics/koho/koho_atsuma/,404,https://www.town.atsuma.lg.jp/office/politics/koho/koho_atsuma/,,HTTPError 404,0
+2026-12-03T00:15:37,016411,大樹町,kouhou,dead,dead,5161,https://www.town.taiki.hokkaido.jp/soshiki/kikaku/kohou_tokei/kouhoutaiki.html,404,https://www.town.taiki.hokkaido.jp/soshiki/kikaku/kohou_tokei/kouhoutaiki.html,,HTTPError 404,0
+2026-12-03T00:15:37,016438,幕別町,kouhou,dead,dead,5174,https://www.town.makubetsu.lg.jp/chosei/kouhou/kouhoumakubetsu/,404,https://www.town.makubetsu.lg.jp/chosei/kouhou/kouhoumakubetsu/,,HTTPError 404,0
+2026-12-03T00:15:37,016683,白糠町,sns_youtube,dead,dead,5236,https://www.youtube.com/@user-if4gf6ys3c,404,https://www.youtube.com/@user-if4gf6ys3c,,HTTPError 404,0
+2026-12-03T00:15:37,282022,尼崎市,sns_line,ok,ok,5286,https://page.line.me/amagasakicity,200,https://page.line.me/amagasakicity,尼崎市 | LINE Official Account,,1
+2026-12-03T00:15:37,282057,洲本市,sns_line,ok,ok,5306,https://page.line.me/sumotocity,200,https://page.line.me/sumotocity,洲本市 | LINE Official Account,,1
+2026-12-03T00:15:37,282065,芦屋市,sns_line,ok,ok,5313,https://page.line.me/ashiyashi5401,200,https://page.line.me/ashiyashi5401,芦屋市 | LINE Official Account,,1
+2026-12-03T00:15:37,282081,相生市,kouhou,ok,ok,5325,https://www.city.aioi.lg.jp/site/kohoaioi/,200,https://www.city.aioi.lg.jp/site/kohoaioi/,広報あいおい 1２月号 - 相生市ホームページ,,1
+2026-12-03T00:15:37,282103,加古川市,sns_line,ok,ok,5338,https://page.line.me/kakogawacity,200,https://page.line.me/kakogawacity,加古川市 | LINE Official Account,,1
+2026-12-03T00:15:37,282120,赤穂市,sns_line,ok,ok,5344,https://page.line.me/akocity,200,https://page.line.me/akocity,赤穂市 | LINE Official Account,,1
+2026-12-03T00:15:37,282138,西脇市,sns_line,ok,ok,5350,https://page.line.me/nishiwakicity,200,https://page.line.me/nishiwakicity,西脇市 | LINE Official Account,,1
+2026-12-03T00:15:37,282162,高砂市,sns_line,ok,ok,5369,https://page.line.me/takasagocity,200,https://page.line.me/takasagocity,高砂市 | LINE Official Account,,1
+2026-12-03T00:15:37,282171,川西市,sns_line,ok,ok,5376,https://page.line.me/city.kawanishi,200,https://page.line.me/city.kawanishi,川西市 | LINE Official Account,,1
+2026-12-03T00:15:37,282189,小野市,sns_line,ok,ok,5382,https://page.line.me/onocity,200,https://line.me/R/ti/p/@onocity?from=page&searchId=onocity,Add LINE friend,,1
+2026-12-03T00:15:37,282197,三田市,sns_line,ok,ok,5388,https://page.line.me/sanda_city,200,https://page.line.me/sanda_city,三田市 | LINE Official Account,,1
+2026-12-03T00:15:37,282201,加西市,sns_line,ok,ok,5393,https://page.line.me/kasaicity,200,https://page.line.me/kasaicity,加西市 | LINE Official Account,,1
+2026-12-03T00:15:37,282219,丹波篠山市,sns_line,ok,ok,5398,https://page.line.me/tambasasayama,200,https://page.line.me/tambasasayama,丹波篠山市 | LINE Official Account,,1
+2026-12-03T00:15:37,282227,養父市,sns_line,ok,ok,5404,https://page.line.me/yabucity,200,https://page.line.me/yabucity,養父（やぶ）市役所 | LINE Official Account,,1
+2026-12-03T00:15:37,282235,丹波市,sns_line,ok,ok,5410,https://page.line.me/tambacity,200,https://page.line.me/tambacity,丹波市 | LINE Official Account,,1
+2026-12-03T00:15:37,282243,南あわじ市,sns_line,ok,ok,5417,https://page.line.me/minamiawajicity,200,https://page.line.me/minamiawajicity,南あわじ市 | LINE Official Account,,1
+2026-12-03T00:15:37,282251,朝来市,sns_line,ok,ok,5422,https://page.line.me/asagocity,200,https://page.line.me/asagocity,朝来市 | LINE Official Account,,1
+2026-12-03T00:15:37,282260,淡路市,sns_line,ok,ok,5429,https://page.line.me/awajicity,200,https://page.line.me/awajicity,淡路市 | LINE Official Account,,1
+2026-12-03T00:15:37,282278,宍粟市,sns_line,ok,ok,5436,https://page.line.me/shisocity,200,https://page.line.me/shisocity,宍粟市 | LINE Official Account,,1
+2026-12-03T00:15:37,282286,加東市,sns_line,ok,ok,5442,https://page.line.me/640ucxcn,200,https://page.line.me/640ucxcn,加東市 | LINE Official Account,,1
+2026-12-03T00:15:37,282294,たつの市,sns_line,ok,ok,5448,https://page.line.me/tatsuno.city,200,https://page.line.me/tatsuno.city,たつの市 | LINE Official Account,,1
+2026-12-03T00:15:37,282294,たつの市,kouhou,dead,dead,5449,https://www.city.tatsuno.lg.jp/shisei/kouhou/kouhoutatsuno/,404,https://www.city.tatsuno.lg.jp/shisei/kouhou/kouhoutatsuno/,,HTTPError 404,0
+2026-12-03T00:15:37,283011,猪名川町,sns_line,ok,ok,5454,https://page.line.me/inagawa_town,200,https://page.line.me/inagawa_town,猪名川町 | LINE Official Account,,1
+2026-12-03T00:15:37,283011,猪名川町,kouhou,dead,dead,5455,https://www.town.inagawa.lg.jp/soshiki/kikakusomu/kouhou/chousei/kouhou/kouhouinagawa/,404,https://www.town.inagawa.lg.jp/soshiki/kikakusomu/kouhou/chousei/kouhou/kouhouinagawa/,,HTTPError 404,0
+2026-12-03T00:15:37,283657,多可町,official,unchecked,unchecked,5456,https://www.town.taka.lg.jp/,,https://www.town.taka.lg.jp/,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>,1
+2026-12-03T00:15:37,283657,多可町,sns_line,ok,ok,5461,https://page.line.me/takacho,200,https://page.line.me/takacho,多可町 | LINE Official Account,,1
+2026-12-03T00:15:37,283657,多可町,kouhou,unchecked,unchecked,5462,https://www.town.taka.lg.jp/kouho/,,https://www.town.taka.lg.jp/kouho/,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>,1
+2026-12-03T00:15:37,283819,稲美町,sns_line,ok,ok,5467,https://page.line.me/inami-town,200,https://page.line.me/inami-town,稲美町 | LINE Official Account,,1
+2026-12-03T00:15:37,283827,播磨町,sns_line,ok,ok,5473,https://page.line.me/harimatown,200,https://page.line.me/harimatown,播磨町 | LINE Official Account,,1
+2026-12-03T00:15:37,284424,市川町,sns_line,ok,ok,5480,https://page.line.me/ichikawa_town,200,https://page.line.me/ichikawa_town,兵庫県市川町 | LINE Official Account,,1
+2026-12-03T00:15:37,284467,神河町,sns_line,ok,ok,5490,https://page.line.me/kamikawa_hyogo,200,https://page.line.me/kamikawa_hyogo,兵庫県神河町（Kamikawa） | LINE Official Account,,1
+2026-12-03T00:15:37,284645,太子町,sns_line,ok,ok,5496,https://page.line.me/hyogo-taishi,200,https://page.line.me/hyogo-taishi,太子町 | LINE Official Account,,1
+2026-12-03T00:15:37,284815,上郡町,sns_line,ok,ok,5502,https://page.line.me/kamigori_town,200,https://page.line.me/kamigori_town,上郡町 | LINE Official Account,,1
+2026-12-03T00:15:37,285013,佐用町,sns_line,ok,ok,5508,https://page.line.me/sayotown,200,https://page.line.me/sayotown,佐用町 | LINE Official Account,,1
+2026-12-03T00:15:37,285854,香美町,kouhou,dead,dead,5513,https://www.town.mikata-kami.lg.jp/www/genre/1000000000090/,404,https://www.town.mikata-kami.lg.jp/www/genre/1000000000090/,,HTTPError 404,0
+2026-12-03T00:15:37,285862,新温泉町,sns_line,ok,ok,5518,https://page.line.me/shinonsentown,200,https://page.line.me/shinonsentown,新温泉町 | LINE Official Account,,1
+2026-12-03T00:15:37,080004,茨城県,sns_line,ok,ok,5525,https://page.line.me/ibarakiken,200,https://page.line.me/ibarakiken,茨城県 | LINE Official Account,,1
+2026-12-03T00:15:37,082015,水戸市,sns_line,ok,ok,5532,https://page.line.me/mitocity,200,https://page.line.me/mitocity,水戸市役所 | LINE Official Account,,1
+2026-12-03T00:15:37,082023,日立市,sns_line,ok,ok,5539,https://page.line.me/hitachi-city,200,https://page.line.me/hitachi-city,日立市 | LINE Official Account,,1
+2026-12-03T00:15:37,082031,土浦市,sns_line,ok,ok,5546,https://page.line.me/tsuchiuracity,200,https://page.line.me/tsuchiuracity,土浦市 | LINE Official Account,,1
+2026-12-03T00:15:37,082040,古河市,sns_line,ok,ok,5553,https://page.line.me/koga_city,200,https://page.line.me/koga_city,古河市 | LINE Official Account,,1
+2026-12-03T00:15:37,082058,石岡市,sns_line,ok,ok,5560,https://page.line.me/ishioka_city,200,https://page.line.me/ishioka_city,石岡市 | LINE Official Account,,1
+2026-12-03T00:15:37,082074,結城市,sns_line,ok,ok,5567,https://page.line.me/yuki-city,200,https://page.line.me/yuki-city,結城市 | LINE Official Account,,1
+2026-12-03T00:15:37,082112,常総市,sns_line,ok,ok,5588,https://page.line.me/joso_city,200,https://page.line.me/joso_city,常総市 | LINE Official Account,,1
+2026-12-03T00:15:37,082171,取手市,sns_line,ok,ok,5620,https://page.line.me/toridecity,200,https://page.line.me/toridecity,取手市役所 | LINE Official Account,,1
+2026-12-03T00:15:37,082198,牛久市,sns_line,ok,ok,5627,https://page.line.me/ushikucity,200,https://page.line.me/ushikucity,牛久市役所 | LINE Official Account,,1
+2026-12-03T00:15:37,082201,つくば市,sns_line,ok,ok,5634,https://page.line.me/tsukubacity,200,https://page.line.me/tsukubacity,つくば市 | LINE Official Account,,1
+2026-12-03T00:15:37,082210,ひたちなか市,sns_line,ok,ok,5641,https://page.line.me/hitachinakacity,200,https://page.line.me/hitachinakacity,ひたちなか市 | LINE Official Account,,1
+2026-12-03T00:15:37,082228,鹿嶋市,sns_line,ok,ok,5648,https://page.line.me/kashima_city,200,https://page.line.me/kashima_city,茨城県鹿嶋市 | LINE Official Account,,1
+2026-12-03T00:15:37,082236,潮来市,sns_line,ok,ok,5654,https://page.line.me/itako082236,200,https://page.line.me/itako082236,茨城県 潮来市 | LINE Official Account,,1
+2026-12-03T00:15:37,082261,那珂市,sns_line,ok,ok,5673,https://page.line.me/naka-city,200,https://page.line.me/naka-city,那珂市役所 | LINE Official Account,,1
+2026-12-03T00:15:37,082279,筑西市,sns_line,ok,ok,5680,https://page.line.me/chikusei-city,200,https://page.line.me/chikusei-city,筑西市 | LINE Official Account,,1
+2026-12-03T00:15:37,082287,坂東市,sns_line,ok,ok,5686,https://page.line.me/bando-city,200,https://page.line.me/bando-city,坂東市 | LINE Official Account,,1
+2026-12-03T00:15:37,082295,稲敷市,sns_line,ok,ok,5693,https://page.line.me/inashiki_city,200,https://page.line.me/inashiki_city,稲敷市 | LINE Official Account,,1
+2026-12-03T00:15:37,082309,かすみがうら市,sns_line,ok,ok,5699,https://page.line.me/kasumigaura_city,200,https://page.line.me/kasumigaura_city,かすみがうら市 | LINE Official Account,,1
+2026-12-03T00:15:37,082317,桜川市,sns_line,ok,ok,5706,https://page.line.me/sakuragawa_city,200,https://page.line.me/sakuragawa_city,桜川市 | LINE Official Account,,1
+2026-12-03T00:15:37,082325,神栖市,sns_line,ok,ok,5712,https://page.line.me/kamisu_city,200,https://page.line.me/kamisu_city,茨城県神栖市 | LINE Official Account,,1
+2026-12-03T00:15:37,082333,行方市,sns_line,ok,ok,5717,https://page.line.me/namegatacity,200,https://page.line.me/namegatacity,行方市 | LINE Official Account,,1
+2026-12-03T00:15:37,082341,鉾田市,sns_line,ok,ok,5723,https://page.line.me/hokotacity,200,https://page.line.me/hokotacity,茨城県鉾田市 | LINE Official Account,,1
+2026-12-03T00:15:37,082350,つくばみらい市,sns_line,ok,ok,5729,https://page.line.me/tsukubamiraicity,200,https://page.line.me/tsukubamiraicity,つくばみらい市 | LINE Official Account,,1
+2026-12-03T00:15:37,083020,茨城町,sns_line,ok,ok,5741,https://page.line.me/ibarakitown,200,https://page.line.me/ibarakitown,茨城町 | LINE Official Account,,1
+2026-12-03T00:15:37,083097,大洗町,sns_line,ok,ok,5746,https://page.line.me/469aifgg,200,https://page.line.me/469aifgg,アライッペ | LINE Official Account,,1
+2026-12-03T00:15:37,083411,東海村,sns_line,ok,ok,5757,https://page.line.me/tokai_vill,200,https://page.line.me/tokai_vill,東海村役場 | LINE Official Account,,1
+2026-12-03T00:15:37,084476,河内町,official,unchecked,unchecked,5777,https://www.town.ibaraki-kawachi.lg.jp/,202,https://www.town.ibaraki-kawachi.lg.jp/,,,1
+2026-12-03T00:15:37,084476,河内町,kouhou,unchecked,unchecked,5780,https://www.town.ibaraki-kawachi.lg.jp/page/dir000109.html,202,https://www.town.ibaraki-kawachi.lg.jp/page/dir000109.html,,,1
+2026-12-03T00:15:37,085421,五霞町,sns_line,ok,ok,5793,https://page.line.me/goka.town08542,200,https://page.line.me/goka.town08542,五霞町 | LINE Official Account,,1
+2026-12-03T00:15:37,085464,境町,sns_line,ok,ok,5799,https://page.line.me/sakaitown,200,https://page.line.me/sakaitown,境町 | LINE Official Account,,1
+2026-12-03T00:15:37,170003,石川県,sns_line,ok,ok,5812,https://page.line.me/ishikawaken,200,https://page.line.me/ishikawaken,石川県 | LINE Official Account,,1
+2026-12-03T00:15:37,172014,金沢市,sns_line,ok,ok,5819,https://page.line.me/cityofkanazawa,200,https://page.line.me/cityofkanazawa,金沢市 | LINE Official Account,,1
+2026-12-03T00:15:37,172022,七尾市,sns_line,ok,ok,5826,https://page.line.me/nanao.city,200,https://page.line.me/nanao.city,七尾市 | LINE Official Account,,1
+2026-12-03T00:15:37,172022,七尾市,kouhou,ok,ok,5827,https://www.city.nanao.lg.jp/koho/shise/koho/kohonanao/,200,https://www.city.nanao.lg.jp/koho/shise/koho/kohonanao/,広報ななお（11月号発行）／七尾市,,1
+2026-12-03T00:15:37,172031,小松市,sns_line,ok,ok,5833,https://page.line.me/komatsu-city,200,https://page.line.me/komatsu-city,小松市 | LINE Official Account,,1
+2026-12-03T00:15:37,172031,小松市,kouhou,dead,dead,5834,https://www.city.komatsu.lg.jp/soshiki/kouhouhisho/kouhoukoucyoutantou/kouhoukomatsu/kohokomatsunew/13429.html,404,https://www.city.komatsu.lg.jp/soshiki/kouhouhisho/kouhoukoucyoutantou/kouhoukomatsu/kohokomatsunew/13429.html,,HTTPError 404,0
+2026-12-03T00:15:37,172049,輪島市,sns_line,ok,ok,5837,https://page.line.me/wajimashi,200,https://page.line.me/wajimashi,輪島市 | LINE Official Account,,1
+2026-12-03T00:15:37,172057,珠洲市,sns_line,ok,ok,5841,https://page.line.me/suzucity,200,https://page.line.me/suzucity,珠洲市 | LINE Official Account,,1
+2026-12-03T00:15:37,172057,珠洲市,kouhou,ok,ok,5842,https://www.city.suzu.lg.jp/site/kouhou-suzu/,200,https://www.city.suzu.lg.jp/site/kouhou-suzu/,広報すず12月号を発行しました - 珠洲市ホームページ,,1
+2026-12-03T00:15:37,172065,加賀市,sns_line,ok,ok,5847,https://page.line.me/kaga-city,200,https://page.line.me/kaga-city,加賀市役所 Kaga City | LINE Official Account,,1
+2026-12-03T00:15:37,172065,加賀市,kouhou,ok,ok,5848,https://www.city.kaga.ishikawa.jp/shisei_gikai/koho_kocho/kohokaga/,200,https://www.city.kaga.ishikawa.jp/shisei_gikai/koho_kocho/kohokaga/,広報かが／加賀市,,1
+2026-12-03T00:15:37,172073,羽咋市,sns_line,ok,ok,5854,https://page.line.me/hakuishi,200,https://page.line.me/hakuishi,羽咋市 | LINE Official Account,,1
+2026-12-03T00:15:37,172090,かほく市,sns_line,ok,ok,5861,https://page.line.me/kahoku-city,200,https://page.line.me/kahoku-city,かほく市 | LINE Official Account,,1
+2026-12-03T00:15:37,172103,白山市,sns_line,ok,ok,5866,https://page.line.me/city.hakusan,200,https://page.line.me/city.hakusan,白山市 | LINE Official Account,,1
+2026-12-03T00:15:37,172111,能美市,sns_line,ok,ok,5872,https://page.line.me/nomicity,200,https://page.line.me/nomicity,能美市 | LINE Official Account,,1
+2026-12-03T00:15:37,172111,能美市,kouhou,dead,dead,5873,https://www.city.nomi.ishikawa.jp/www/genre/1553578652379/,404,https://www.city.nomi.ishikawa.jp/www/genre/1553578652379/,,HTTPError 404,0
+2026-12-03T00:15:37,172120,野々市市,sns_line,ok,ok,5878,https://page.line.me/nonoichicity,200,https://page.line.me/nonoichicity,野々市市 | LINE Official Account,,1
+2026-12-03T00:15:37,173240,川北町,sns_line,ok,ok,5883,https://page.line.me/kawakita_town,200,https://page.line.me/kawakita_town,川北町 | LINE Official Account,,1
+2026-12-03T00:15:37,173614,津幡町,sns_line,ok,ok,5889,https://page.line.me/tsubata-town,200,https://page.line.me/tsubata-town,石川県津幡町 | LINE Official Account,,1
+2026-12-03T00:15:37,173614,津幡町,kouhou,dead,dead,5890,https://www.town.tsubata.lg.jp/division/kikaku/kouhou_tsubata.html,404,https://www.town.tsubata.lg.jp/division/kikaku/kouhou_tsubata.html,,HTTPError 404,0
+2026-12-03T00:15:37,173657,内灘町,sns_line,ok,ok,5894,https://page.line.me/uchinada-town,200,https://page.line.me/uchinada-town,内灘町 | LINE Official Account,,1
+2026-12-03T00:15:37,173843,志賀町,sns_line,ok,ok,5900,https://page.line.me/shikatown,200,https://page.line.me/shikatown,志賀町 | LINE Official Account,,1
+2026-12-03T00:15:37,173843,志賀町,kouhou,dead,dead,5901,https://www.town.shika.lg.jp/jouhou/kouhou_shika/kouhou_backnumber.html,404,https://www.town.shika.lg.jp/jouhou/kouhou_shika/kouhou_backnumber.html,,HTTPError 404,0
+2026-12-03T00:15:37,173860,宝達志水町,sns_line,ok,ok,5905,https://page.line.me/hodatsushimizu,200,https://page.line.me/hodatsushimizu,宝達志水町 | LINE Official Account,,1
+2026-12-03T00:15:37,173860,宝達志水町,kouhou,ok,ok,5906,https://www.hodatsushimizu.jp/soshiki/johosuishinka/3/2/,200,https://www.hodatsushimizu.jp/soshiki/johosuishinka/3/2/,広報／宝達志水町,,1
+2026-12-03T00:15:37,174076,中能登町,sns_line,ok,ok,5909,https://page.line.me/nakanoto,200,https://page.line.me/nakanoto,中能登町 | LINE Official Account,,1
+2026-12-03T00:15:37,174637,能登町,sns_line,ok,ok,5921,https://page.line.me/noto.town,200,https://page.line.me/noto.town,能登町 | LINE Official Account,,1
+2026-12-03T00:15:37,174637,能登町,kouhou,dead,dead,5922,https://www.town.noto.lg.jp/www/free/index.jsp,404,https://www.town.noto.lg.jp/www/free/index.jsp,,HTTPError 404,0
+2026-12-03T00:15:37,030007,岩手県,sns_line,ok,ok,5928,https://page.line.me/iwate.pref,200,https://page.line.me/iwate.pref,岩手県 | LINE Official Account,,1
+2026-12-03T00:15:37,032018,盛岡市,sns_line,ok,ok,5935,https://page.line.me/moriokacity,200,https://page.line.me/moriokacity,盛岡市 | LINE Official Account,,1
+2026-12-03T00:15:37,032018,盛岡市,kouhou,dead,dead,5936,https://www.city.morioka.iwate.jp/shisei/1021559/1021610/kohomorioka/,404,https://www.city.morioka.iwate.jp/shisei/1021559/1021610/kohomorioka/,,HTTPError 404,0
+2026-12-03T00:15:37,032026,宮古市,sns_line,ok,ok,5942,https://page.line.me/385miyako,200,https://page.line.me/385miyako,宮古市 | LINE Official Account,,1
+2026-12-03T00:15:37,032026,宮古市,kouhou,dead,dead,5943,https://www.city.miyako.iwate.jp/index/sosiki/kouhou_miyako.html,404,https://www.city.miyako.iwate.jp/index/sosiki/kouhou_miyako.html,,HTTPError 404,0
+2026-12-03T00:15:37,032034,大船渡市,kouhou,dead,dead,5950,https://www.city.ofunato.iwate.jp/site/koho/,404,https://www.city.ofunato.iwate.jp/site/koho/,,HTTPError 404,0
+2026-12-03T00:15:37,032077,久慈市,kouhou,dead,dead,5970,https://www.city.kuji.iwate.jp/shisei/koho/kohokuji/index.html,,https://www.city.kuji.iwate.jp/shisei/koho/kohokuji/index.html,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>,0
+2026-12-03T00:15:37,032085,遠野市,sns_line,ok,ok,5973,https://page.line.me/tonocity,200,https://page.line.me/tonocity,遠野市 | LINE Official Account,,1
+2026-12-03T00:15:37,032115,釜石市,sns_line,ok,ok,5991,https://page.line.me/kamaishi03211,200,https://page.line.me/kamaishi03211,釜石市 | LINE Official Account,,1
+2026-12-03T00:15:37,032131,二戸市,sns_line,ok,ok,5997,https://page.line.me/ninohe_city,200,https://page.line.me/ninohe_city,二戸市 | LINE Official Account,,1
+2026-12-03T00:15:37,032140,八幡平市,sns_line,ok,ok,6004,https://page.line.me/hachimantaicity,200,https://page.line.me/hachimantaicity,八幡平市 | LINE Official Account,,1
+2026-12-03T00:15:37,032158,奥州市,sns_line,ok,ok,6011,https://page.line.me/oshucity,200,https://page.line.me/oshucity,岩手県奥州市 | LINE Official Account,,1
+2026-12-03T00:15:37,032166,滝沢市,sns_line,ok,ok,6018,https://page.line.me/takizawa-line,200,https://page.line.me/takizawa-line,滝沢市 | LINE Official Account,,1
+2026-12-03T00:15:37,032166,滝沢市,kouhou,dead,dead,6019,https://www.city.takizawa.iwate.jp/kouhou/,404,https://www.city.takizawa.iwate.jp/kouhou/,,HTTPError 404,0
+2026-12-03T00:15:37,033219,紫波町,sns_line,ok,ok,6039,https://page.line.me/shiwatown,200,https://page.line.me/shiwatown,紫波町 | LINE Official Account,,1
+2026-12-03T00:15:37,033227,矢巾町,sns_line,ok,ok,6046,https://page.line.me/yahaba-town,200,https://page.line.me/yahaba-town,矢巾町 | LINE Official Account,,1
+2026-12-03T00:15:37,033669,西和賀町,sns_line,ok,ok,6049,https://page.line.me/nishiwaga_town,200,https://page.line.me/nishiwaga_town,西和賀町 | LINE Official Account,,1
+2026-12-03T00:15:37,033812,金ケ崎町,sns_line,ok,ok,6056,https://page.line.me/kanegasakitown,200,https://page.line.me/kanegasakitown,金ケ崎町 | LINE Official Account,,1
+2026-12-03T00:15:37,034029,平泉町,sns_line,ok,ok,6061,https://page.line.me/hiraizumitown,200,https://page.line.me/hiraizumitown,平泉町 | LINE Official Account,,1
+2026-12-03T00:15:37,034614,大槌町,sns_line,ok,ok,6071,https://page.line.me/otsuchi,200,https://page.line.me/otsuchi,大槌町役場 | LINE Official Account,,1
+2026-12-03T00:15:37,034835,岩泉町,sns_line,ok,ok,6082,https://page.line.me/iwaizumi_town,200,https://page.line.me/iwaizumi_town,岩泉町 | LINE Official Account,,1
+2026-12-03T00:15:37,034843,田野畑村,sns_line,ok,ok,6088,https://page.line.me/tanohata,200,https://page.line.me/tanohata,田野畑村 | LINE Official Account,,1
+2026-12-03T00:15:37,035017,軽米町,sns_line,ok,ok,6097,https://page.line.me/karumai,200,https://page.line.me/karumai,岩手県軽米町 | LINE Official Account,,1
+2026-12-03T00:15:37,035033,野田村,sns_line,ok,ok,6103,https://page.line.me/noda_vill,200,https://page.line.me/noda_vill,野田村 | LINE Official Account,,1
+2026-12-03T00:15:37,035076,洋野町,sns_line,ok,ok,6111,https://page.line.me/iwate-hirono-town,200,https://page.line.me/iwate-hirono-town,岩手県洋野町 | LINE Official Account,,1
+2026-12-03T00:15:37,372064,さぬき市,kouhou,dead,dead,6160,https://www.city.sanuki.kagawa.jp/life/prmagazine/prmagazine,,https://www.city.sanuki.kagawa.jp/life/prmagazine/prmagazine,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>,0
+2026-12-03T00:15:37,373869,宇多津町,kouhou,dead,dead,6195,https://www.town.utazu.lg.jp/chosei/sonota/koho/,404,https://www.town.utazu.lg.jp/chosei/sonota/koho/,,HTTPError 404,0
+2026-12-03T00:15:37,374067,まんのう町,kouhou,dead,dead,6214,https://www.town.manno.lg.jp/chosei/koho_manno/,404,https://www.town.manno.lg.jp/chosei/koho_manno/,,HTTPError 404,0
+2026-12-03T00:15:37,462063,阿久根市,kouhou,dead,dead,6242,https://www.city.akune.lg.jp/shiseijoho/koho/kohoakune/,404,https://www.city.akune.lg.jp/shiseijoho/koho/kohoakune/,,HTTPError 404,0
+2026-12-03T00:15:37,465054,屋久島町,kouhou,dead,dead,6391,http://www.town.yakushima.kagoshima.jp/info-magazine/,404,http://www.town.yakushima.kagoshima.jp/info-magazine/,,HTTPError 404,0
+2026-12-03T00:15:37,465348,知名町,kouhou,dead,dead,6446,https://www.town.china.lg.jp/kikakushinkou/kurasu/chosejoho/koho-kocho/kohochina/,404,https://www.town.china.lg.jp/kikakushinkou/kurasu/chosejoho/koho-kocho/kohochina/,,HTTPError 404,0
+2026-12-03T00:15:37,142115,秦野市,kouhou,dead,dead,6535,https://www.city.hadano.kanagawa.jp/www/genre/1000000000680/,404,https://www.city.hadano.kanagawa.jp/www/genre/1000000000680/,,HTTPError 404,0
