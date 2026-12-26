@@ -2041,3 +2041,82 @@ checked_at,entity_code,entity_name,kind,prev_status,new_status,link_id,url,http_
 2026-12-25T08:11:13,422142,南島原市,kouhou,dead,dead,8206,https://www.city.minamishimabara.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=662,404,https://www.city.minamishimabara.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=662,,HTTPError 404,0
 2026-12-25T08:11:13,423238,波佐見町,kouhou,dead,dead,8235,https://www.town.hasami.lg.jp/machi/chousei/3/3911.html,404,https://www.town.hasami.lg.jp/machi/chousei/3/3911.html,,HTTPError 404,0
 2026-12-25T08:11:13,423831,小値賀町,kouhou,dead,dead,8240,https://www.town.ojika.lg.jp/soshiki/soumu/1/5/129.html,404,https://www.town.ojika.lg.jp/soshiki/soumu/1/5/129.html,,HTTPError 404,0
+2026-12-26T08:08:46,282243,南あわじ市,saiyo,dead,dead,17189,https://www.city.minamiawaji.hyogo.jp/adv/ba.php?id=100,403,https://www.city.minamiawaji.hyogo.jp/adv/ba.php?id=100,,HTTPError 403,0
+2026-12-26T08:08:46,282260,淡路市,saiyo,dead,dead,17195,https://www.city.awaji.lg.jp/soshiki/soumu/57477.html,404,https://www.city.awaji.lg.jp/soshiki/soumu/57477.html,,HTTPError 404,0
+2026-12-26T08:08:46,283827,播磨町,nyusatsu,ok,ok,17207,https://www.town.harima.lg.jp/business/nyusatsu/index.html,,https://www.town.harima.lg.jp/business/nyusatsu/index.html,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>,0
+2026-12-26T08:08:46,283827,播磨町,saiyo,ok,ok,17208,https://www.town.harima.lg.jp/chosejoho/shokuinsaiyo/index.html,,https://www.town.harima.lg.jp/chosejoho/shokuinsaiyo/index.html,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>,0
+2026-12-26T08:08:46,283827,播磨町,sougou_keikaku,ok,ok,17209,https://www.town.harima.lg.jp/chosejoho/shisaku/sogo/index.html,,https://www.town.harima.lg.jp/chosejoho/shisaku/sogo/index.html,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>,0
+2026-12-26T08:08:46,283827,播磨町,toukei,ok,ok,17210,https://www.town.harima.lg.jp/chosejoho/tokejoho/index.html,,https://www.town.harima.lg.jp/chosejoho/tokejoho/index.html,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>,0
+2026-12-26T08:08:46,290009,奈良県,saiyo,dead,dead,17230,https://www.pref.nara.lg.jp/n002/14227.html,404,https://www.pref.nara.lg.jp/n002/14227.html,,HTTPError 404,0
+2026-12-26T08:08:46,294012,高取町,nyusatsu,dead,dead,17285,https://www.town.takatori.nara.jp/contents_detail.php?co=new&frmId=2704,404,https://www.town.takatori.nara.jp/contents_detail.php?co=new&frmId=2704,,HTTPError 404,0
+2026-12-26T08:08:46,303810,美浜町,nyusatsu,dead,dead,17344,http://www.town.mihama.wakayama.jp/bunya/nyusatsu/,404,http://www.town.mihama.wakayama.jp/bunya/nyusatsu/,,HTTPError 404,0
+2026-12-26T08:08:46,303810,美浜町,toukei,dead,dead,17345,http://www.town.mihama.wakayama.jp/bunya/tokei/,404,http://www.town.mihama.wakayama.jp/bunya/tokei/,,HTTPError 404,0
+2026-12-26T08:08:46,303836,由良町,nyusatsu,dead,dead,17348,http://www.town.yura.wakayama.jp/bunya/nyusatsu/,404,http://www.town.yura.wakayama.jp/bunya/nyusatsu/,,HTTPError 404,0
+2026-12-26T08:08:46,313718,琴浦町,nyusatsu,dead,dead,17376,https://www.town.kotoura.tottori.jp/bunya/nyusatujoho/,404,https://www.town.kotoura.tottori.jp/bunya/nyusatujoho/,,HTTPError 404,0
+2026-12-26T08:08:46,313718,琴浦町,sougou_keikaku,dead,dead,17377,https://www.town.kotoura.tottori.jp/bunya/sogokeikaku/,404,https://www.town.kotoura.tottori.jp/bunya/sogokeikaku/,,HTTPError 404,0
+2026-12-26T08:08:46,314013,日南町,saiyo,dead,ok,17383,https://www.town.nichinan.lg.jp/soshikikarasagasu/somuka/jinji/saiyo/22713.html,200,https://www.town.nichinan.lg.jp/soshikikarasagasu/somuka/jinji/saiyo/22713.html,令和9年4月1日採用予定の第5回日南町職員採用資格試験／日南町,,1
+2026-12-26T08:08:46,330001,岡山県,saiyo,dead,dead,17428,https://www.pref.okayama.jp/life/3/49/234/,404,https://www.pref.okayama.jp/life/3/49/234/,,HTTPError 404,0
+2026-12-26T08:08:46,332160,浅口市,sougou_keikaku,ok,dead,17473,https://www.city.asakuchi.lg.jp/page/2408.html,404,https://www.city.asakuchi.lg.jp/page/2408.html,,HTTPError 404,1
+2026-12-26T08:08:46,342041,三原市,saiyo,dead,dead,17508,https://www.city.mihara.hiroshima.jp/adv/ba.php?id=154,403,https://www.city.mihara.hiroshima.jp/adv/ba.php?id=154,,HTTPError 403,0
+2026-12-26T08:08:46,350001,山口県,saiyo,ok,ok,17549,https://www.pref.yamaguchi.lg.jp/adv/ba.php?id=135,200,https://www.pref.yamaguchi.lg.jp/site/saiyo-joho/,山口県職員採用試験情報 - 山口県ホームページ,,1
+2026-12-26T08:08:46,353051,周防大島町,saiyo,dead,dead,17586,https://www.town.suo-oshima.lg.jp/adv/ba.php?id=60,403,https://www.town.suo-oshima.lg.jp/adv/ba.php?id=60,,HTTPError 403,0
+2026-12-26T08:08:46,370002,香川県,nyusatsu,ok,ok,17635,https://www.pref.kagawa.lg.jp/dobokukanri/nyusatu/index.html,200,https://www.pref.kagawa.lg.jp/shigoto/chotatsu-nyusatsu/1009435/1009436/index.html,公共工事の入札・契約｜香川県公式ホームページ,,1
+2026-12-26T08:08:46,370002,香川県,saiyo,ok,ok,17636,https://www.pref.kagawa.lg.jp/jinji/saiyou/index.html,200,https://www.pref.kagawa.lg.jp/saiyou/saiyo/index.html,採用試験｜香川県職員採用情報,,1
+2026-12-26T08:08:46,370002,香川県,sougou_keikaku,ok,ok,17637,https://www.pref.kagawa.lg.jp/seisaku/sogo/index.html,200,https://www.pref.kagawa.lg.jp/kensei/seisaku/1016545/1016546/index.html,総合計画・行政評価｜香川県公式ホームページ,,1
+2026-12-26T08:08:46,370002,香川県,toukei,ok,ok,17638,https://www.pref.kagawa.lg.jp/tokei/index.html,200,https://www.pref.kagawa.lg.jp/kensei/pref/1000010/1024591/1019301/index.html,統計調査課｜香川県公式ホームページ,,1
+2026-12-26T08:08:46,380008,愛媛県,saiyo,ok,ok,17678,https://www.pref.ehime.jp/adv/ba.php?id=147,200,https://recruit.pref.ehime.jp/,愛媛県職員採用情報サイト | 「公務員」を、超えてゆけ。 | 愛媛県人事委員会事務局,,1
+2026-12-26T08:08:46,382078,大洲市,saiyo,dead,dead,17699,https://www.city.ozu.ehime.jp/adv/ba.php?id=79,403,https://www.city.ozu.ehime.jp/adv/ba.php?id=79,,HTTPError 403,0
+2026-12-26T08:08:46,383864,久万高原町,saiyo,dead,dead,17714,https://www.kumakogen.jp/soshiki/2/22476.html,404,https://www.kumakogen.jp/soshiki/2/22476.html,,HTTPError 404,0
+2026-12-26T08:08:46,402141,豊前市,nyusatsu,dead,dead,17801,https://www.city.buzen.lg.jp/business/nyusatu/index.html,404,https://www.city.buzen.lg.jp/business/nyusatu/index.html,,HTTPError 404,0
+2026-12-26T08:08:46,402141,豊前市,saiyo,dead,dead,17802,https://www.city.buzen.lg.jp/sisei/saiyou/index.html,404,https://www.city.buzen.lg.jp/sisei/saiyou/index.html,,HTTPError 404,0
+2026-12-26T08:08:46,402281,朝倉市,saiyo,dead,dead,17834,https://www.city.asakura.lg.jp/soshiki/2/15647.html,404,https://www.city.asakura.lg.jp/soshiki/2/15647.html,,HTTPError 404,0
+2026-12-26T08:08:46,403431,志免町,saiyo,dead,dead,17849,https://www.town.shime.lg.jp/adv/ba.php?id=94,403,https://www.town.shime.lg.jp/adv/ba.php?id=94,,HTTPError 403,0
+2026-12-26T08:08:46,292125,宇陀市,kouhou,dead,dead,8329,https://www.city.uda.nara.jp/shisei/kouhou/kouhou/,,https://www.city.uda.nara.jp/shisei/kouhou/kouhou/,,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>,0
+2026-12-26T08:08:46,293229,山添村,kouhou,dead,dead,8331,http://www.vill.yamazoe.nara.jp/kohoyamazoe,404,http://www.vill.yamazoe.nara.jp/kohoyamazoe,,HTTPError 404,0
+2026-12-26T08:08:46,294012,高取町,kouhou,dead,dead,8377,https://www.town.takatori.nara.jp/category_list.php?frmCd=3-3-0-0-0,404,https://www.town.takatori.nara.jp/category_list.php?frmCd=3-3-0-0-0,,HTTPError 404,0
+2026-12-26T08:08:46,294241,上牧町,kouhou,dead,dead,8389,https://www.town.kanmaki.nara.jp/choseijoho/koho_kocho/2/,404,https://www.town.kanmaki.nara.jp/choseijoho/koho_kocho/2/,,HTTPError 404,0
+2026-12-26T08:08:46,294250,王寺町,kouhou,dead,dead,8394,https://www.town.oji.nara.jp/kakuka/somu/seisakusuishin/gyomuannai/koho_kocho/koho/kohoshi/,404,https://www.town.oji.nara.jp/kakuka/somu/seisakusuishin/gyomuannai/koho_kocho/koho/kohoshi/,,HTTPError 404,0
+2026-12-26T08:08:46,294268,広陵町,kouhou,dead,dead,8399,https://www.town.koryo.nara.jp/contents_detail.php?frmId=3528,404,https://www.town.koryo.nara.jp/contents_detail.php?frmId=3528,,HTTPError 404,0
+2026-12-26T08:08:46,294411,吉野町,kouhou,dead,dead,8412,https://www.town.yoshino.nara.jp/about/koho/kohoshi/,404,https://www.town.yoshino.nara.jp/about/koho/kohoshi/,,HTTPError 404,0
+2026-12-26T08:08:46,152161,糸魚川市,kouhou,dead,dead,8545,https://www.city.itoigawa.lg.jp/2753.htm,404,https://www.city.itoigawa.lg.jp/2753.htm,,HTTPError 404,0
+2026-12-26T08:08:46,153079,聖籠町,kouhou,dead,dead,8600,https://www.town.seiro.niigata.jp/kouho/kouhou.html,404,https://www.town.seiro.niigata.jp/kouho/kouhou.html,,HTTPError 404,0
+2026-12-26T08:08:46,442046,日田市,kouhou,dead,dead,8676,https://www.city.hita.oita.jp/soshiki/somubu/kikakuka/kohokocho/johokokai/koho/koho_hita/,404,https://www.city.hita.oita.jp/soshiki/somubu/kikakuka/kohokocho/johokokai/koho/koho_hita/,,HTTPError 404,0
+2026-12-26T08:08:46,442119,宇佐市,kouhou,dead,dead,8721,https://www.city.usa.oita.jp/sougo/soshiki/10/hishokoho/1/2/8/kououusa/,404,https://www.city.usa.oita.jp/sougo/soshiki/10/hishokoho/1/2/8/kououusa/,,HTTPError 404,0
+2026-12-26T08:08:46,444618,九重町,kouhou,dead,dead,8756,https://www.town.kokonoe.oita.jp/categories/menu/kouhou/kokonoe/,404,https://www.town.kokonoe.oita.jp/categories/menu/kouhou/kokonoe/,,HTTPError 404,0
+2026-12-26T08:08:46,331007,岡山市,kouhou,dead,dead,8775,https://www.city.okayama.jp/shisei/category/4-14-6-0-0-0-0-0-0-0.html,404,https://www.city.okayama.jp/shisei/category/4-14-6-0-0-0-0-0-0-0.html,,HTTPError 404,0
+2026-12-26T08:08:46,332020,倉敷市,sns_youtube,dead,dead,8780,https://www.youtube.com/user/KurashikiCItyPR,404,https://www.youtube.com/user/KurashikiCItyPR,,HTTPError 404,0
+2026-12-26T08:08:46,332054,笠岡市,kouhou,ok,ok,8801,https://www.city.kasaoka.okayama.jp/site/kouhou/,200,https://www.city.kasaoka.okayama.jp/site/kouhou/,広報かさおか令和９年１月号を掲載しました - 笠岡市ホームページ,,1
+2026-12-26T08:08:46,332089,総社市,kouhou,dead,dead,8815,https://www.city.soja.okayama.jp/siseizyouhouka/sisei/kouhou_kouchou/koho_soja/kouhousi.html,404,https://www.city.soja.okayama.jp/siseizyouhouka/sisei/kouhou_kouchou/koho_soja/kouhousi.html,,HTTPError 404,0
+2026-12-26T08:08:46,332160,浅口市,kouhou,dead,dead,8861,https://www.city.asakuchi.lg.jp/page/2319.html,404,https://www.city.asakuchi.lg.jp/page/2319.html,,HTTPError 404,0
+2026-12-26T08:08:46,336220,勝央町,kouhou,dead,dead,8899,http://www.town.shoo.lg.jp/publicity/,404,http://www.town.shoo.lg.jp/publicity/,,HTTPError 404,0
+2026-12-26T08:08:46,470007,沖縄県,official,ok,ok,8927,https://www.pref.okinawa.lg.jp/,200,https://www.pref.okinawa.lg.jp/,沖縄県公式ホームページ,,1
+2026-12-26T08:08:46,472115,沖縄市,official,ok,ok,8971,https://www.city.okinawa.okinawa.jp/,200,https://www.city.okinawa.okinawa.jp/,沖縄市役所公式ホームページ,,1
+2026-12-26T08:08:46,472123,豊見城市,kouhou,dead,dead,8981,https://www.city.tomigusuku.lg.jp/soshiki/1/1002/gyomuannai/4/2/1399.html,404,https://www.city.tomigusuku.lg.jp/soshiki/1/1002/gyomuannai/4/2/1399.html,,HTTPError 404,0
+2026-12-26T08:08:46,473014,国頭村,official,ok,ok,8999,https://www.vill.kunigami.okinawa.jp/,200,https://www.vill.kunigami.okinawa.jp/,国頭村,,1
+2026-12-26T08:08:46,473014,国頭村,kouhou,ok,ok,9003,http://www.vill.kunigami.okinawa.jp/gyousei/,200,https://www.vill.kunigami.okinawa.jp/gyousei/,行政情報 | 国頭村,,1
+2026-12-26T08:08:46,473022,大宜味村,kouhou,dead,dead,9007,https://www.vill.ogimi.okinawa.jp/soshiki/kikaku_kanko/gyomu/koho/koho/337.html,404,https://www.vill.ogimi.okinawa.jp/soshiki/kikaku_kanko/gyomu/koho/koho/337.html,,HTTPError 404,0
+2026-12-26T08:08:46,473031,東村,kouhou,dead,dead,9013,https://www.vill.higashi.okinawa.jp/soshikikarasagasu/somuzaiseika/gyomuannai/3/1/,404,https://www.vill.higashi.okinawa.jp/soshikikarasagasu/somuzaiseika/gyomuannai/3/1/,,HTTPError 404,0
+2026-12-26T08:08:46,473138,宜野座村,kouhou,dead,dead,9027,http://www.vill.ginoza.okinawa.jp/pr,404,http://www.vill.ginoza.okinawa.jp/pr,,HTTPError 404,0
+2026-12-26T08:08:46,473260,北谷町,kouhou,ok,ok,9047,https://www.chatan.jp/choseijoho/koho/kohochatan/index.html,200,https://www.chatan.jp/choseijoho/koho/kohochatan/index.html,Request Rejected,,1
+2026-12-26T08:08:46,473286,中城村,kouhou,dead,dead,9054,https://www.vill.nakagusuku.okinawa.jp/detail.jsp?id=99894&pageStart=0&menuid=16651&funcid=2,404,https://www.vill.nakagusuku.okinawa.jp/detail.jsp?id=99894&pageStart=0&menuid=16651&funcid=2,,HTTPError 404,0
+2026-12-26T08:08:46,473294,西原町,kouhou,dead,dead,9060,https://www.town.nishihara.okinawa.jp/papers/nishihara/,404,https://www.town.nishihara.okinawa.jp/papers/nishihara/,,HTTPError 404,0
+2026-12-26T08:08:46,473502,南風原町,kouhou,dead,dead,9070,https://www.town.haebaru.lg.jp/bunya/kohohaebaru/,404,https://www.town.haebaru.lg.jp/bunya/kohohaebaru/,,HTTPError 404,0
+2026-12-26T08:08:46,272027,岸和田市,kouhou,dead,dead,9147,https://www.city.kishiwada.osaka.jp/site/kouhou/,,https://www.city.kishiwada.osaka.jp/site/kouhou/,,URLError: <urlopen error [Errno -2] Name or service not known>,0
+2026-12-26T08:08:46,272221,羽曳野市,kouhou,dead,dead,9279,https://www.city.habikino.lg.jp/soshiki/shichou/hisho/kouhouhabikino/,404,https://www.city.habikino.lg.jp/soshiki/shichou/hisho/kouhouhabikino/,,HTTPError 404,0
+2026-12-26T08:08:46,272281,泉南市,kouhou,dead,dead,9316,https://www.city.sennan.lg.jp/kakuka/seichousenryaku/furusato/jouhouhashin/kohojohohashin/kohosennan/1455015829359.html,404,https://www.city.sennan.lg.jp/kakuka/seichousenryaku/furusato/jouhouhashin/kohojohohashin/kohosennan/1455015829359.html,,HTTPError 404,0
+2026-12-26T08:08:46,272329,阪南市,kouhou,dead,dead,9341,https://www.city.hannan.lg.jp/kakuka/mirai/promotion/baitai/kouhou_top/,404,https://www.city.hannan.lg.jp/kakuka/mirai/promotion/baitai/kouhou_top/,,HTTPError 404,0
+2026-12-26T08:08:46,273821,河南町,kouhou,dead,dead,9387,https://www.town.kanan.osaka.jp/gyoseijoho/koho_kocho/1/,404,https://www.town.kanan.osaka.jp/gyoseijoho/koho_kocho/1/,,HTTPError 404,0
+2026-12-26T08:08:46,273830,千早赤阪村,kouhou,dead,dead,9391,https://www.vill.chihayaakasaka.osaka.jp/kakuka/sonseisenryaku/hishokikaku/kouhou/2_2/,404,https://www.vill.chihayaakasaka.osaka.jp/kakuka/sonseisenryaku/hishokikaku/kouhou/2_2/,,HTTPError 404,0
+2026-12-26T08:08:46,412015,佐賀市,kouhou,dead,dead,9404,https://www.city.saga.lg.jp/main/368.html,404,https://www.city.saga.lg.jp/main/368.html,,HTTPError 404,0
+2026-12-26T08:08:46,412023,唐津市,kouhou,dead,dead,9409,https://www.city.karatsu.lg.jp/shise/koho/kohoshi/,404,https://www.city.karatsu.lg.jp/shise/koho/kohoshi/,,HTTPError 404,0
+2026-12-26T08:08:46,412104,神埼市,kouhou,unchecked,unchecked,9460,https://www.city.kanzaki.saga.jp/main.php/30.html,500,https://www.city.kanzaki.saga.jp/main.php/30.html,,HTTPError 500,1
+2026-12-26T08:08:46,413411,基山町,kouhou,dead,dead,9470,https://www.town.kiyama.lg.jp/list00786.html,404,https://www.town.kiyama.lg.jp/list00786.html,,HTTPError 404,0
+2026-12-26T08:08:46,414247,江北町,sns_youtube,dead,dead,9497,https://www.youtube.com/@user-xt9lv9ru2t,404,https://www.youtube.com/@user-xt9lv9ru2t,,HTTPError 404,0
+2026-12-26T08:08:46,112011,川越市,kouhou,dead,dead,9528,https://www.city.kawagoe.saitama.jp/shisei/kochokoho/kohokawagoe/,404,https://www.city.kawagoe.saitama.jp/shisei/kochokoho/kohokawagoe/,,HTTPError 404,0
+2026-12-26T08:08:46,112020,熊谷市,kouhou,dead,dead,9535,https://www.city.kumagaya.lg.jp/about/kouhou/shiho/,404,https://www.city.kumagaya.lg.jp/about/kouhou/shiho/,,HTTPError 404,0
+2026-12-26T08:08:46,112321,久喜市,kouhou,dead,dead,9697,https://www.city.kuki.lg.jp/shisei/koho/kuki/,404,https://www.city.kuki.lg.jp/shisei/koho/kuki/,,HTTPError 404,0
+2026-12-26T08:08:46,112411,鶴ヶ島市,official,ok,ok,9744,https://www.city.tsurugashima.lg.jp/,202,https://www.city.tsurugashima.lg.jp/,,,0
+2026-12-26T08:08:46,112411,鶴ヶ島市,kouhou,ok,ok,9750,https://www.city.tsurugashima.lg.jp/page/dir000228.html,202,https://www.city.tsurugashima.lg.jp/page/dir000228.html,,,0
+2026-12-26T08:08:46,113433,小川町,kouhou,dead,dead,9815,https://www.town.ogawa.saitama.jp/category/2-15-0-0-0.html,404,https://www.town.ogawa.saitama.jp/category/2-15-0-0-0.html,,HTTPError 404,0
+2026-12-26T08:08:46,114081,寄居町,kouhou,dead,dead,9892,https://www.town.yorii.saitama.jp/site/webbook/,404,https://www.town.yorii.saitama.jp/site/webbook/,,HTTPError 404,0
+2026-12-26T08:08:46,114651,松伏町,kouhou,dead,dead,9910,https://www.town.matsubushi.lg.jp/www/contents/1369361899924/,404,https://www.town.matsubushi.lg.jp/www/contents/1369361899924/,,HTTPError 404,0
